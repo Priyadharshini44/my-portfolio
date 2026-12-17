@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Portrait placeholder for Priyadharshini M">
+  <rect width="600" height="720" fill="#EAE3D7" />
+  <rect x="28" y="28" width="544" height="664" fill="none" stroke="#141414" stroke-opacity="0.22" stroke-width="1.5" />
+  <circle cx="300" cy="255" r="92" fill="#141414" fill-opacity="0.14" />
+  <path d="M145 585c18-105 84-165 155-165s137 60 155 165" fill="#141414" fill-opacity="0.14" />
+  <text x="300" y="645" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#141414">
+    PRIYADHARSHINI M
+  </text>
+  <text x="300" y="674" text-anchor="middle" font-family="monospace" font-size="13" fill="#5A554E">
+    TRICHY, TAMIL NADU • ADD PHOTO IN /assets
+  </text>
+</svg>

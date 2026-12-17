@@ -1,0 +1,2 @@
+Place your portrait or project visuals here (for example `portrait.jpg`).
+If you add a portrait image, update the `<img>` `src` in `frontend/index.html` and `frontend/about.html` from `/assets/avatar-placeholder.svg` to `/assets/<your-file-name>`.

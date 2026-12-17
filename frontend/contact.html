@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Priyadharshini M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body data-page="contact">
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <section class="page-header">
+      <div class="role-label">Get In Touch</div>
+      <h1 class="page-title">Contact</h1>
+    </section>
+
+    <section class="section-pad" style="border-bottom:0;">
+      <div class="cards-grid-2">
+        <div class="card-light">
+          <div class="role-label">Direct Details</div>
+          <p style="margin:0.75rem 0 0.25rem;"><strong>Email:</strong> <span id="contact-email"></span></p>
+          <p style="margin:0.25rem 0;"><strong>Phone:</strong> <span id="contact-phone"></span></p>
+          <p style="margin:0.25rem 0;"><strong>Location:</strong> <span id="contact-location"></span></p>
+        </div>
+
+        <form id="contact-form" class="card-light">
+          <div class="role-label" style="margin-bottom:0.75rem;">Quick Inquiry Note</div>
+          <div style="margin-bottom:0.75rem;">
+            <label for="sender-name" style="display:block;font-size:0.85rem;margin-bottom:0.25rem;">Your Name</label>
+            <input id="sender-name" type="text" required style="width:100%;padding:0.65rem;border:1px solid var(--border);background:var(--bg);" />
+          </div>
+          <div style="margin-bottom:0.75rem;">
+            <label for="sender-msg" style="display:block;font-size:0.85rem;margin-bottom:0.25rem;">Message</label>
+            <textarea id="sender-msg" rows="3" required style="width:100%;padding:0.65rem;border:1px solid var(--border);background:var(--bg);"></textarea>
+          </div>
+          <button class="btn" type="submit">Send Note</button>
+          <p id="contact-status" style="margin:0.75rem 0 0;font-size:0.88rem;color:var(--muted);"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="footer-dark"></footer>
+  <div id="portfolio-assistant"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
